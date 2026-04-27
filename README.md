@@ -34,8 +34,18 @@ pip install -r requirements.txt
 
 ### Menggunakan Shell/Terminal
 ```bash
-mkdir submission
-cd submission
+# Clone repository ini (jika belum ada di lokal)
+git clone https://github.com/NicholasHG25/Proyek_Analisis_Data.git
+
+# Masuk ke direktori proyek
+cd Proyek_Analisis_Data
+
+# Membuat virtual environment (Opsional tapi disarankan)
+python -m venv venv
+source venv/bin/activate  # Untuk Mac/Linux
+venv\Scripts\activate     # Untuk Windows
+
+# Instalasi library yang dibutuhkan
 pip install -r requirements.txt
 ```
 
